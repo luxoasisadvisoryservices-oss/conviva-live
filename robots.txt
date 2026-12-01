@@ -3,4 +3,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.oasisguestlab.ai/sitemap.xml
+Sitemap: https://oasisguestlab.ai/sitemap.xml
